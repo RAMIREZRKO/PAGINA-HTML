@@ -9,14 +9,16 @@ body {
 
 header {
     text-align: center;
-    padding: 20px;
+    padding: 30px;
+    background-color: #e8f1ff;
 }
 
-main {
-    padding: 20px;
+header h1 {
+    font-size: 40px;
 }
 
-footer {
-    padding: 20px;
-    text-align: center;
+header img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
 }
